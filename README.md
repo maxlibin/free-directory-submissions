@@ -196,6 +196,7 @@ A bulk list of launch/submission sites — 894 free, 324 paid, each with a DR. *
 | neeed.directory | Startup / product directory | 71 | [submit](https://neeed.directory/) |
 | Aura++ | Startup / product directory | 70 | [submit](https://auraplusplus.com/) |
 | FoundrList | Startup / product directory | 70 | [submit](https://foundrlist.com/) |
+| Tool Index | AI tool directory | 71 | [submit](https://toolindex.net/submit) |
 | Future Tools | AI tool directory | 70 | [submit](https://www.futuretools.io/submit-a-tool) |
 | How Brands Are Built | Press / publication | 70 | [submit](https://howbrandsarebuilt.com/submit/) |
 | magicbox.tools | Startup / product directory | 70 | [submit](https://magicbox.tools/) |
