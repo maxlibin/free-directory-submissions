@@ -13,7 +13,7 @@ dead, paywalled, or login-gated sites — this one isn't.)
 
 ---
 
-## ✅ Submit instantly — no login, no badge, no payment (14)
+## ✅ Submit instantly — no login, no badge, no payment (15)
 
 | # | Directory | Submit link | DA/DR |
 |---|-----------|-------------|-------|
@@ -31,25 +31,26 @@ dead, paywalled, or login-gated sites — this one isn't.)
 | 12 | Launchpedia | https://launchpedia.co/submit/ | ? |
 | 13 | Joinly | https://joinly.xyz/submit-startup | ? |
 | 14 | Phyco | https://phyco.org/submit | ? |
+| 15 | Stepthrough AI Tools Directory | https://ynteractive.com/content/ai-tools/submit (also a no-key JSON API for agents: https://ynteractive.com/content/ai-tools/submit-api) | DR 44 |
 
 ## ✅ No login, but add their free badge to your site (6)
 
 | # | Directory | Submit link | DA/DR |
 |---|-----------|-------------|-------|
-| 15 | Twelve Tools | https://twelve.tools/submit-your-tool | **DR 81** |
-| 16 | TheSaaSDir | https://thesaasdir.com/submit/ | ? |
-| 17 | Toolpilot | https://www.toolpilot.ai/pages/submit-your-ai-tool | ~DR 77 |
-| 18 | AI Toolz Dir | https://www.aitoolzdir.com/submit | DR ~27–63 |
-| 19 | Sitelike | https://www.sitelike.org/add-site/ | ~DR 71 |
-| 20 | Submit AI Tools | https://submitaitools.org/submit-your-ai-tool/ | DA 61 |
+| 16 | Twelve Tools | https://twelve.tools/submit-your-tool | **DR 81** |
+| 17 | TheSaaSDir | https://thesaasdir.com/submit/ | ? |
+| 18 | Toolpilot | https://www.toolpilot.ai/pages/submit-your-ai-tool | ~DR 77 |
+| 19 | AI Toolz Dir | https://www.aitoolzdir.com/submit | DR ~27–63 |
+| 20 | Sitelike | https://www.sitelike.org/add-site/ | ~DR 71 |
+| 21 | Submit AI Tools | https://submitaitools.org/submit-your-ai-tool/ | DA 61 |
 
 ## ✅ No login, general/low-SEO (3)
 
 | # | Directory | Submit link | DA/DR |
 |---|-----------|-------------|-------|
-| 21 | One Page Love | https://onepagelove.com/submit | ? |
-| 22 | Brownbook | https://www.brownbook.net/add-business | DA ~61 |
-| 23 | SoMuch | https://www.somuch.com/submit-links/ | ? |
+| 22 | One Page Love | https://onepagelove.com/submit | ? |
+| 23 | Brownbook | https://www.brownbook.net/add-business | DA ~61 |
+| 24 | SoMuch | https://www.somuch.com/submit-links/ | ? |
 
 ---
 
