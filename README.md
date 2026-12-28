@@ -964,6 +964,7 @@ A bulk list of launch/submission sites — 894 free, 324 paid, each with a DR. *
 | StarTap | Startup / product directory | ? | [submit](https://startap.cc/play) |
 | CodeTrendy | Startup / product directory | ? | [submit](https://codetrendy.com/submit) |
 | SitePatent | Startup / product directory | ? | [submit](https://sitepatent.com/submit) |
+| TiorAI | AI tool directory | ? | [submit](https://tiorai.com/submit/) |
 
 </details>
 
