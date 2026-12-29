@@ -292,7 +292,7 @@ A bulk list of launch/submission sites — 894 free, 324 paid, each with a DR. *
 | Built At Lightspeed | Design gallery | 52 | [submit](https://www.builtatlightspeed.com) |
 | Huzzler | Startup / product directory | 52 | [submit](https://huzzler.so/) |
 | Launch trylaunch | Startup / product directory | 52 | [submit](https://trylaunch.ai/) |
-| RankInPublic | Startup / product directory | 52 | [submit](https://rankinpublic.xyz/) |
+| RankInPublic | Startup / product directory (keyless Agent API & /llms.txt) | 55 | [submit](https://rankinpublic.xyz/agents) |
 | Shipybara | Startup / product directory | 52 | [submit](https://shipybara.com/) |
 | Built In | Press / publication | 52 | [submit](https://builtin.com/expert-contributors) |
 | DevPost | Developer-tools channel | 52 | [submit](http://devpost.com/software) |
