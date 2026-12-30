@@ -1298,5 +1298,8 @@ A bulk list of launch/submission sites — 894 free, 324 paid, each with a DR. *
 | ToolsForCreators | Startup / product directory | 0 | [submit](https://toolsforcreators.com/) |
 | Untapped Founders | Startup / product directory | 0 | [submit](https://untappedfounders.org/) |
 | Public Prompts | AI tool directory | ? | [submit](https://www.publicprompts.art/submit) |
+| Agent Index | AI tool directory | ? | [submit](https://aiagentindex.com/get-listed/) |
+| itjustclicked | Startup / product directory | ? | [submit](https://itjustclicked.com/get-listed) |
+| Lister | Startup / product directory | ? | [submit](https://www.lister.ai/companies) |
 
 </details>
